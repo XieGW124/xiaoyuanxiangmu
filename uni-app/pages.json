@@ -1,0 +1,77 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": { "navigationBarTitleText": "选择身份" }
+    },
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "社团发现" }
+    },
+    {
+      "path": "pages/club/detail",
+      "style": { "navigationBarTitleText": "社团详情" }
+    },
+    {
+      "path": "pages/recruitment/list",
+      "style": { "navigationBarTitleText": "招新活动" }
+    },
+    {
+      "path": "pages/recruitment/detail",
+      "style": { "navigationBarTitleText": "活动详情" }
+    },
+    {
+      "path": "pages/application/form",
+      "style": { "navigationBarTitleText": "填写报名" }
+    },
+    {
+      "path": "pages/application/list",
+      "style": { "navigationBarTitleText": "我的报名" }
+    },
+    {
+      "path": "pages/application/detail",
+      "style": { "navigationBarTitleText": "报名详情" }
+    },
+    {
+      "path": "pages/review/list",
+      "style": { "navigationBarTitleText": "报名审核" }
+    },
+    {
+      "path": "pages/review/detail",
+      "style": { "navigationBarTitleText": "审核详情" }
+    },
+    {
+      "path": "pages/message/list",
+      "style": { "navigationBarTitleText": "消息通知" }
+    },
+    {
+      "path": "pages/user/profile",
+      "style": { "navigationBarTitleText": "个人中心" }
+    },
+    {
+      "path": "pages/admin/dashboard",
+      "style": { "navigationBarTitleText": "管理概览" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#4f46e5",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "校园社团报名",
+    "backgroundColor": "#f5f7fb",
+    "backgroundTextStyle": "dark",
+    "enablePullDownRefresh": false
+  },
+  "tabBar": {
+    "color": "#8a90a0",
+    "selectedColor": "#4f46e5",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "首页" },
+      { "pagePath": "pages/recruitment/list", "text": "招新" },
+      { "pagePath": "pages/application/list", "text": "报名" },
+      { "pagePath": "pages/message/list", "text": "消息" },
+      { "pagePath": "pages/user/profile", "text": "我的" }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "campus-club-registration",
+  "version": "0.1.0",
+  "private": true,
+  "description": "校园社团报名项目三层后端示例",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "start:web": "node web/server.js",
+    "test": "node --test",
+    "verify:integration": "node scripts/integration-check.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
